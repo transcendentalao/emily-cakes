@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emily Cakes | Bolos por encomenda no Huambo</title>
+  <meta name="description" content="Emily Cakes: confeitaria no Huambo, Angola, especializada em bolos por encomenda para aniversários, casamentos, noivados e ocasiões especiais.">
+  <meta name="theme-color" content="#D4958E">
+  <link rel="icon" type="image/svg+xml" href="assets/icones/logotipo.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="link-saltar" href="#catalogo">Saltar para o catálogo</a>
+
+  <!-- ============ CABEÇALHO ============ -->
+  <header class="cabecalho" id="cabecalho">
+    <div class="cabecalho-conteudo contentor">
+      <a class="logotipo" href="#inicio" aria-label="Emily Cakes, ir para o início">
+        <img class="logotipo-icone" src="assets/icones/logotipo.svg" alt="" width="44" height="44">
+        <span class="logotipo-texto">
+          <span class="logotipo-nome">Emily</span>
+          <span class="logotipo-sub">Cakes</span>
+        </span>
+      </a>
+
+      <nav class="navegacao-principal" id="navegacao-principal" aria-label="Navegação principal">
+        <ul class="navegacao-lista">
+          <li><a class="navegacao-link" href="#inicio">Início</a></li>
+          <li><a class="navegacao-link" href="#catalogo">Catálogo</a></li>
+          <li><a class="navegacao-link" href="#contactos">Contactos</a></li>
+        </ul>
+      </nav>
+
+      <div class="cabecalho-acoes">
+        <button type="button" class="botao-carrinho" id="botao-abrir-carrinho" aria-label="Abrir carrinho de compras">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+            <path d="M3 4h2.2l2.2 11h9.4l2-8H6.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="9.2" cy="19" r="1.5" fill="currentColor"/>
+            <circle cx="16.2" cy="19" r="1.5" fill="currentColor"/>
+          </svg>
+          <span class="contador-carrinho" id="contador-carrinho" aria-live="polite">0</span>
+        </button>
+        <button type="button" class="botao botao-primario botao-encomendar" id="botao-encomendar">Encomendar</button>
+        <button type="button" class="botao-menu" id="botao-menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="navegacao-principal">
+          <span class="botao-menu-linha"></span>
+          <span class="botao-menu-linha"></span>
+          <span class="botao-menu-linha"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio" aria-labelledby="titulo-hero">
+      <div class="hero-conteudo contentor">
+        <div class="hero-texto">
+          <p class="etiqueta-secao">Confeitaria · Huambo, Angola</p>
+          <h1 class="hero-titulo" id="titulo-hero">Bolos que transformam <em>momentos</em> em memórias douradas</h1>
+          <p class="hero-descricao">Na Emily Cakes cada bolo é feito por encomenda, com ingredientes selecionados, acabamento delicado e todo o cuidado que a sua celebração merece.</p>
+          <div class="hero-botoes">
+            <a class="botao botao-primario" href="#catalogo" id="botao-explorar-catalogo">Explorar o catálogo</a>
+            <a class="botao botao-contorno" href="#contactos">Falar connosco</a>
+          </div>
+          <ul class="hero-destaques">
+            <li>Feito por encomenda</li>
+            <li>Atendimento por marcação</li>
+            <li>Huambo, Angola</li>
+          </ul>
+        </div>
+        <div class="hero-imagem">
+          <div class="hero-arco">
+            <img src="assets/imagens/hero-bolo.svg" alt="Bolo elegante de três andares com flores e detalhes dourados" width="520" height="520">
+          </div>
+          <span class="hero-selo" aria-hidden="true">Feito<br>à mão</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CATÁLOGO ============ -->
+    <section class="catalogo" id="catalogo" aria-labelledby="titulo-catalogo">
+      <div class="contentor">
+        <div class="catalogo-cabecalho">
+          <p class="etiqueta-secao">O nosso catálogo</p>
+          <h2 class="titulo-secao" id="titulo-catalogo">Escolha o bolo ideal para a sua ocasião</h2>
+          <p class="subtitulo-secao">Preços em Kwanzas (Kz). As imagens são ilustrativas e cada bolo pode ser adaptado ao seu gosto.</p>
+        </div>
+
+        <div class="filtros-catalogo" id="filtros-catalogo" role="group" aria-label="Filtrar por categoria"></div>
+
+        <div class="catalogo-produtos" id="catalogo-produtos"></div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTOS ============ -->
+    <section class="contactos" id="contactos" aria-labelledby="titulo-contactos">
+      <div class="contentor">
+        <div class="catalogo-cabecalho">
+          <p class="etiqueta-secao">Contactos</p>
+          <h2 class="titulo-secao" id="titulo-contactos">Vamos criar o seu bolo</h2>
+          <p class="subtitulo-secao">O atendimento é feito por marcação. Escreva-nos e combinamos todos os detalhes da sua encomenda.</p>
+        </div>
+
+        <ul class="contactos-lista">
+          <li class="cartao-contacto">
+            <span class="cartao-contacto-icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span>
+            <h3 class="cartao-contacto-titulo">Localização</h3>
+            <p class="cartao-contacto-texto">Huambo, Angola</p>
+            <p class="cartao-contacto-nota">Atendimento por marcação</p>
+          </li>
+          <li class="cartao-contacto">
+            <span class="cartao-contacto-icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26"><path d="M4 20l1.2-4.2A8 8 0 1 1 8.3 19L4 20z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.3 8.6c.3 2.4 2.7 4.8 5.1 5.1l1.1-1.2-1.9-1.1-.8.7a4 4 0 0 1-1.9-1.9l.7-.8-1.1-1.9-1.2 1.1z" fill="currentColor"/></svg>
+            </span>
+            <h3 class="cartao-contacto-titulo">WhatsApp</h3>
+            <p class="cartao-contacto-texto"><a href="#" data-config-link="whatsapp" data-config="whatsappExibicao" target="_blank" rel="noopener noreferrer">+244 900 000 000</a></p>
+            <p class="cartao-contacto-nota">Número de demonstração</p>
+          </li>
+          <li class="cartao-contacto">
+            <span class="cartao-contacto-icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26"><rect x="3" y="5.5" width="18" height="13" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 7.5l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </span>
+            <h3 class="cartao-contacto-titulo">E-mail</h3>
+            <p class="cartao-contacto-texto"><a href="#" data-config-link="email" data-config="email">geral@emilycakes.example</a></p>
+            <p class="cartao-contacto-nota">E-mail de demonstração</p>
+          </li>
+          <li class="cartao-contacto">
+            <span class="cartao-contacto-icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="16.6" cy="7.4" r="1" fill="currentColor"/></svg>
+            </span>
+            <h3 class="cartao-contacto-titulo">Instagram</h3>
+            <p class="cartao-contacto-texto"><a href="#" data-config-link="instagram" data-config="instagramExibicao" target="_blank" rel="noopener noreferrer">@emillycakes_ao</a></p>
+            <p class="cartao-contacto-nota">Veja os nossos trabalhos</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="rodape">
+    <div class="rodape-conteudo contentor">
+      <div class="rodape-marca">
+        <p class="rodape-nome">Emily Cakes</p>
+        <p class="rodape-texto">Confeitaria e bolos por encomenda.<br>Huambo, Angola · Atendimento por marcação.</p>
+      </div>
+      <ul class="rodape-links">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#contactos">Contactos</a></li>
+      </ul>
+      <ul class="rodape-contactos">
+        <li>WhatsApp: <a href="#" data-config-link="whatsapp" data-config="whatsappExibicao" target="_blank" rel="noopener noreferrer">+244 900 000 000</a></li>
+        <li>E-mail: <a href="#" data-config-link="email" data-config="email">geral@emilycakes.example</a></li>
+        <li>Instagram: <a href="#" data-config-link="instagram" data-config="instagramExibicao" target="_blank" rel="noopener noreferrer">@emillycakes_ao</a></li>
+      </ul>
+    </div>
+    <p class="rodape-direitos">© <span id="ano-atual">2026</span> Emily Cakes. Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- ============ CARRINHO (gaveta lateral) ============ -->
+  <div class="fundo-escurecido" id="fundo-escurecido" hidden></div>
+
+  <aside class="carrinho-compras" id="carrinho-compras" role="dialog" aria-modal="true" aria-labelledby="titulo-carrinho" aria-hidden="true" tabindex="-1">
+    <div class="carrinho-cabecalho">
+      <h2 class="carrinho-titulo" id="titulo-carrinho">O seu carrinho</h2>
+      <button type="button" class="botao-fechar" id="botao-fechar-carrinho" aria-label="Fechar carrinho">&times;</button>
+    </div>
+
+    <div class="carrinho-corpo">
+      <div class="carrinho-vazio" id="carrinho-vazio">
+        <p class="carrinho-vazio-titulo">O carrinho está vazio</p>
+        <p class="carrinho-vazio-texto">Escolha os seus bolos preferidos no catálogo.</p>
+        <button type="button" class="botao botao-contorno" id="botao-ver-catalogo">Ver catálogo</button>
+      </div>
+      <ul class="carrinho-itens" id="carrinho-itens"></ul>
+    </div>
+
+    <div class="carrinho-rodape" id="carrinho-rodape">
+      <dl class="carrinho-totais">
+        <div class="carrinho-linha"><dt>Subtotal</dt><dd id="carrinho-subtotal">0 Kz</dd></div>
+        <div class="carrinho-linha carrinho-linha-total"><dt>Total</dt><dd id="carrinho-total">0 Kz</dd></div>
+      </dl>
+      <button type="button" class="botao botao-primario botao-bloco" id="botao-finalizar">Finalizar encomenda</button>
+      <button type="button" class="botao-texto" id="botao-limpar-carrinho">Esvaziar carrinho</button>
+    </div>
+  </aside>
+
+  <!-- ============ FINALIZAÇÃO DA ENCOMENDA ============ -->
+  <div class="painel-finalizacao" id="painel-finalizacao" role="dialog" aria-modal="true" aria-labelledby="titulo-finalizacao" aria-hidden="true" hidden>
+    <div class="painel-finalizacao-caixa" id="caixa-finalizacao" tabindex="-1">
+      <div class="painel-cabecalho">
+        <h2 class="painel-titulo" id="titulo-finalizacao">Finalizar encomenda</h2>
+        <button type="button" class="botao-fechar" id="botao-fechar-finalizacao" aria-label="Fechar finalização">&times;</button>
+      </div>
+
+      <div class="painel-grelha">
+        <form class="formulario-encomenda" id="formulario-encomenda" novalidate>
+          <h3 class="painel-subtitulo">Os seus dados</h3>
+
+          <div class="campo">
+            <label class="campo-etiqueta" for="campo-nome">Nome do cliente</label>
+            <input class="campo-entrada" type="text" id="campo-nome" name="nome" autocomplete="name" placeholder="O seu nome completo" required aria-describedby="erro-nome">
+            <p class="campo-erro" id="erro-nome" role="alert"></p>
+          </div>
+
+          <div class="campo">
+            <label class="campo-etiqueta" for="campo-telefone">Número de telefone</label>
+            <input class="campo-entrada" type="tel" id="campo-telefone" name="telefone" autocomplete="tel" inputmode="tel" placeholder="9XX XXX XXX" required aria-describedby="erro-telefone">
+            <p class="campo-erro" id="erro-telefone" role="alert"></p>
+          </div>
+
+          <div class="campo">
+            <label class="campo-etiqueta" for="campo-data">Data pretendida</label>
+            <input class="campo-entrada" type="date" id="campo-data" name="data" required aria-describedby="erro-data">
+            <p class="campo-erro" id="erro-data" role="alert"></p>
+          </div>
+
+          <div class="campo">
+            <label class="campo-etiqueta" for="campo-observacoes">Observações <span class="campo-opcional">(opcional)</span></label>
+            <textarea class="campo-entrada campo-area" id="campo-observacoes" name="observacoes" rows="3" maxlength="400" placeholder="Sabor, tema, cores, mensagem no bolo, alergias…"></textarea>
+          </div>
+
+          <button type="submit" class="botao botao-primario botao-bloco" id="botao-enviar-encomenda">Enviar encomenda</button>
+          <button type="button" class="botao-texto" id="botao-voltar-carrinho">Voltar ao carrinho</button>
+        </form>
+
+        <div class="resumo-coluna">
+          <section class="resumo-encomenda" aria-labelledby="titulo-resumo">
+            <h3 class="painel-subtitulo" id="titulo-resumo">Resumo da encomenda</h3>
+            <ul class="resumo-itens" id="resumo-itens"></ul>
+            <dl class="carrinho-totais">
+              <div class="carrinho-linha"><dt>Subtotal</dt><dd id="resumo-subtotal">0 Kz</dd></div>
+              <div class="carrinho-linha carrinho-linha-total"><dt>Total</dt><dd id="resumo-total">0 Kz</dd></div>
+            </dl>
+          </section>
+
+          <section class="dados-bancarios" aria-labelledby="titulo-bancarios">
+            <h3 class="painel-subtitulo" id="titulo-bancarios">Dados para pagamento</h3>
+            <p class="dados-bancarios-nota">Dados de demonstração, a substituir pelos dados reais.</p>
+            <dl class="dados-bancarios-lista">
+              <div><dt>Titular</dt><dd data-config="titular">Emily Cakes</dd></div>
+              <div><dt>Banco</dt><dd data-config="banco">Banco de Demonstração</dd></div>
+              <div><dt>IBAN</dt><dd class="dados-iban" id="texto-iban" data-config="iban">AO06 0000 0000 0000 0000 0000 0</dd></div>
+            </dl>
+            <button type="button" class="botao botao-contorno botao-pequeno" id="botao-copiar-iban">Copiar IBAN</button>
+          </section>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ MODAL DE CONFIRMAÇÃO ============ -->
+  <div class="modal-confirmacao" id="modal-confirmacao" role="dialog" aria-modal="true" aria-labelledby="titulo-confirmacao" aria-describedby="texto-confirmacao" aria-hidden="true" hidden>
+    <div class="modal-caixa" id="caixa-confirmacao" tabindex="-1">
+      <span class="modal-icone" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="30" height="30"><path d="M12 21s-7-4.6-7-10.2A4 4 0 0 1 12 8.4a4 4 0 0 1 7 2.4C19 16.4 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      </span>
+      <h2 class="modal-titulo" id="titulo-confirmacao">Encomenda quase confirmada</h2>
+      <p class="modal-texto" id="texto-confirmacao">A sua encomenda está quase confirmada! A encomenda fica condicionada à confirmação do pagamento. Para concluir o processo, envie o comprovativo através do nosso WhatsApp Business.</p>
+      <div class="modal-botoes">
+        <a class="botao botao-primario" id="botao-enviar-whatsapp" href="#" target="_blank" rel="noopener noreferrer">Enviar pelo WhatsApp</a>
+        <button type="button" class="botao botao-contorno" id="botao-voltar-modal">Voltar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ AVISOS ============ -->
+  <div class="aviso-toast" id="aviso-toast" role="status" aria-live="polite" hidden>
+    <span class="aviso-texto" id="aviso-texto"></span>
+    <button type="button" class="aviso-acao" id="aviso-acao" hidden>Ver carrinho</button>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
